@@ -1,0 +1,23 @@
+{
+  "id": "hono-api",
+  "name": "Hono API",
+  "description": "Simple Hono API running on Bun, deployed to Magic Containers.",
+  "icon": "code",
+  "containers": [
+    {
+      "name": "app",
+      "imageNamespace": "library",
+      "imageName": "oven/bun",
+      "imageTag": "1-alpine",
+      "environmentVariables": [],
+      "volumes": [],
+      "endpoints": [
+        {
+          "displayName": "HTTP",
+          "type": "CDN",
+          "containerPort": 3000
+        }
+      ]
+    }
+  ]
+}
